@@ -1,0 +1,7 @@
+services:
+  web:
+    image: nginx:alpine
+    ports:
+      - "127.0.0.1:${PORT:-8270}:80"
+    volumes:
+      - ./frontend/out:/usr/share/nginx/html:ro
